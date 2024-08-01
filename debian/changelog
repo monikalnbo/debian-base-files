@@ -1,3 +1,12 @@
+base-files (13.4) unstable; urgency=medium
+
+  [ Helmut Grohne ]
+  * Tighten the merged-/usr preinst check. Closes: #1076491.
+  [ Santiago Vila ]
+  * Raise Standards-Version to 4.7.0.
+
+ -- Santiago Vila <sanvila@debian.org>  Thu, 01 Aug 2024 12:30:00 +0200
+
 base-files (13.3) unstable; urgency=medium
 
   [ Helmut Grohne ]
