@@ -6,7 +6,6 @@ touch -d "${BUILD_DATE}" motd/*
 touch -d "${BUILD_DATE}" origins/*
 touch -d "${BUILD_DATE}" share/*
 touch -d "1996-12-16 02:58:50 UTC" licenses/Artistic
-touch -d "1999-08-26 12:06:20 UTC" licenses/BSD
 touch -d "2004-12-19 20:30:25 UTC" licenses/Apache-2.0
 touch -d "2017-04-03 11:00:00 UTC" licenses/MPL-1.1
 touch -d "2017-04-03 20:00:00 UTC" licenses/MPL-2.0
