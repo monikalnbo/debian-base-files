@@ -26,7 +26,8 @@ Comment:
  The Artistic License in /usr/share/common-licenses is the one coming
  from Perl and its SPDX name is "Artistic License 1.0 (Perl)".
 
-Files: licenses/GFDL-*
+Files: licenses/AGPL-*
+       licenses/GFDL-*
        licenses/GPL-*
        licenses/LGPL-*
 Copyright: 1989-2008 Free Software Foundation, Inc.
@@ -35,3 +36,8 @@ License: verbatim
  of this license document, but changing it is not allowed.
 Comment:
  The GNU licenses in /usr/share/common-licenses were taken from ftp.gnu.org.
+
+Files: licenses/Artistic-2.0
+Copyright: 2000-2006, The Perl Foundation.
+ Everyone is permitted to copy and distribute verbatim copies of this license
+ document, but changing it is not allowed.
