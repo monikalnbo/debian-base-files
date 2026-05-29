@@ -81,3 +81,8 @@ override_dh_installdeb:
 	  '-DVENDORFILE=$(VENDORFILE)' \
 	  '-DUSR_MERGE_MULTILIB=$(USR_MERGE_MULTILIB)' \
 	  '-DUSR_MERGE_RTLDLIB=$(USR_MERGE_RTLDLIB)'
+
+override_dh_bugfiles:
+ifeq ($(VENDORFILE),debian)
+	dh_bugfiles
+endif
