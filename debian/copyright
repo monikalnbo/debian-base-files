@@ -32,12 +32,13 @@ Files: licenses/AGPL-*
        licenses/LGPL-*
 Copyright: 1989-2008 Free Software Foundation, Inc.
 License: verbatim
- Everyone is permitted to copy and distribute verbatim copies
- of this license document, but changing it is not allowed.
 Comment:
  The GNU licenses in /usr/share/common-licenses were taken from ftp.gnu.org.
 
 Files: licenses/Artistic-2.0
 Copyright: 2000-2006, The Perl Foundation.
- Everyone is permitted to copy and distribute verbatim copies of this license
- document, but changing it is not allowed.
+License: verbatim
+
+License: verbatim
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
