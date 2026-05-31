@@ -1,3 +1,13 @@
+base-files (14.2) unstable; urgency=medium
+
+  * Make it easier for derivatives to change the name of the system.
+    Thanks to Arnaud Rebillout. Closes: #1111436.
+  * Fix copyright-refers-to-symlink-license lintian warning.
+  * Fix missing-field-in-dep5-copyright lintian warning.
+  * Drop some unused lintian overrides.
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 31 May 2026 11:20:00 +0200
+
 base-files (14.1) unstable; urgency=medium
 
   * Do not create empty lastlog, btmp or wtmp in the initial install anymore.
