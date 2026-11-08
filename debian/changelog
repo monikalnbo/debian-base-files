@@ -1,3 +1,9 @@
+base-files (13.8+deb13u8) trixie; urgency=medium
+
+  * Update debian_version and os-release for Debian 13.8 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 08 Nov 2026 21:20:00 +0100
+
 base-files (13.8+deb13u7) trixie; urgency=medium
 
   * Update debian_version and os-release for Debian 13.7 point release.
